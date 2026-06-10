@@ -1,0 +1,68 @@
+/* estilos basicos*/
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #ffffff;
+    font-family: sans-serif;
+}
+
+/* Contenedor principal con CSS Grid */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Contenedor individual de cada foto */
+.foto-item {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* imagenes */
+.foto-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Alturas */
+.alto-grande {
+    grid-row-end: span 3;
+}
+
+.alto-mediano {
+    grid-row-end: span 2;
+}
+
+.alto-chico {
+    grid-row-end: span 1;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .galeria-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Celulares grandes */
+@media (max-width: 768px) {
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Celulares pequenios */
+@media (max-width: 480px) {
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+
+    
+}
